@@ -1,5 +1,4 @@
-# Ignore all microservice application.properties files
-**/src/main/resources/application.properties
+
 
 # Ignore build folders
 **/target/
