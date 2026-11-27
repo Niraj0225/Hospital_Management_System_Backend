@@ -1,0 +1,14 @@
+# Sensitive configuration
+src/main/resources/application.properties
+
+# Environment variables
+.env
+.env.*
+
+# Build files
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
