@@ -1,7 +1,10 @@
-# Sensitive configuration
-src/main/resources/application.properties
+# Ignore all microservice application.properties files
+**/src/main/resources/application.properties
 
-# Environment variables
+# Ignore build folders
+**/target/
+
+# Ignore environment files
 .env
 .env.*
 
